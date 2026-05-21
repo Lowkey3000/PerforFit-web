@@ -29,6 +29,6 @@
     ".next/types/**/*.ts",
     ".next/dev/types/**/*.ts",
     "**/*.mts"
-  ],
+, ".next/components/Navbar.tsx", ".next/components/Hero.tsx", ".next/components/Features.tsx", ".next/components/CTA.TSX"  ],
   "exclude": ["node_modules"]
 }
